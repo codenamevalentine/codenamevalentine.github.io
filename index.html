@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Code Name: Valentine</title>
 <meta name="claude:search" content="Landing page for a 2-day blind date trip for students called Code Name: Valentine. Visitors see the dates, the 15 boys and 15 girls split, a scrolling two-day itinerary with a bus ride, blindfold barbecue, candle dinner, DJ deck, truth or dare bottle and a FLAMES game, plus an FAQ, then build and copy a DM to join the early list. Dark dusk bonfire scene with a dossier, ticket and Polaroid look. Also known as an event page, trip website or invite site.">
-<meta name="description" content="A 2-day blind date trip for TIET students, 13–14 Feb 2027. 30 people, 15 boys and 15 girls, one villa, separate beds. Friends from outside can join too.">
+<meta name="description" content="A 2-day blind date trip for TIET students, 13–14 Feb 2027. 30 people, 15 boys and 15 girls, one villa, separate beds. Pickup from Patiala &amp; Chandigarh. Friends from outside can join too.">
 <meta name="theme-color" content="#0D0A0B">
 <meta name="robots" content="index, follow">
 <!-- Link preview (WhatsApp, Instagram, iMessage). An image preview needs a full public URL, so add og:url and og:image once the site has its domain. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Code Name: Valentine">
 <meta property="og:title" content="Code Name: Valentine">
-<meta property="og:description" content="30 strangers. 2 days. 13–14 Feb 2027. A blind date trip for TIET students, and friends from outside can join too.">
+<meta property="og:description" content="30 strangers. 2 days. 13–14 Feb 2027. A blind date trip for TIET students, and friends from outside can join too. Pickup from Patiala &amp; Chandigarh.">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Code Name: Valentine">
@@ -111,6 +111,7 @@ h1{margin:clamp(14px,2.4vh,26px) 0 0;font:600 clamp(52px,min(13.6vw,18.6vh),216p
 .hero-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 48px;align-items:start;margin-top:clamp(14px,2.4vh,34px);padding-bottom:clamp(150px,23vh,300px);animation:up .8s 1.5s var(--ease) both}
 @keyframes up{from{opacity:0;transform:translateY(24px)}}
 .sub{font:italic 500 clamp(23px,2.3vw,34px)/1.18 var(--serif);max-width:33ch;text-wrap:balance}
+.pick{margin-top:14px;font:500 15px/1.4 var(--mono);color:var(--amber)}.pick:empty{display:none}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;margin-top:22px}
 .note{margin-top:12px;font-size:15px;font-weight:600;color:var(--cream)}
 .count{text-align:left}
@@ -157,6 +158,7 @@ h1{margin:clamp(14px,2.4vh,26px) 0 0;font:600 clamp(52px,min(13.6vw,18.6vh),216p
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line-2)}
 .facts div{position:relative;padding:20px 20px 30px 0;border-bottom:1px solid var(--line)}
 .facts div:nth-child(even){padding-left:24px;border-left:1px solid var(--line)}
+.facts .wide{grid-column:1/-1}
 .facts div::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--ember);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
 .facts div:hover::after{transform:scaleX(1)}
 .facts dt{font:500 13px/1.4 var(--mono);color:var(--amber)}
@@ -334,6 +336,7 @@ h1{margin:clamp(14px,2.4vh,26px) 0 0;font:600 clamp(52px,min(13.6vw,18.6vh),216p
 .tk h3{font:600 clamp(35px,5vw,72px)/.92 var(--serif);letter-spacing:-.035em}
 .tk dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px;margin-top:clamp(24px,3vw,44px);padding-top:22px;border-top:1px solid rgba(29,18,20,.22)}
 .tk dt{font:500 13px/1.4 var(--mono);color:var(--paper-soft)}.tk dd{margin-top:4px;font-size:17px;font-weight:700;line-height:1.32}
+.tk .two-col{grid-column:span 2}.tk dd a{display:inline-block;padding-block:4px;margin-block:-4px;color:var(--velvet);text-underline-offset:4px}@media(max-width:900px){.tk .two-col{grid-column:auto}}
 .tk dd small{display:block;font-size:15px;font-weight:500;color:var(--paper-soft)}
 .tk-b svg{width:108px;height:108px}.tk-b strong{display:block;font:700 62px/.9 var(--num);letter-spacing:-.05em}.tk-b p{margin-top:8px;font-weight:600;font-size:15.5px;line-height:1.45}
 .tk-b .btn{background:var(--velvet);color:var(--cream);width:100%}@media(hover:hover){.tk-b .btn:hover{color:var(--obsidian)}}
@@ -357,6 +360,8 @@ h1{margin:clamp(14px,2.4vh,26px) 0 0;font:600 clamp(52px,min(13.6vw,18.6vh),216p
 .ans.on{grid-template-rows:1fr;visibility:visible;transition-delay:0s}
 .ans p{overflow:hidden;color:var(--sand);max-width:60ch}.ans p::after{content:"";display:block;height:24px}
 @media(max-width:900px){.faq{grid-template-columns:minmax(0,1fr)}}
+
+@media(max-width:380px){.facts dd{font-size:22px}.tk dl{column-gap:16px}.tk dd{font-size:15.5px}}   /* keeps "To be announced" on one line inside its column */
 
 /* footer */
 footer{border-top:1px solid var(--line);background:var(--wine);padding-block:clamp(56px,7vw,100px) 40px}
@@ -441,6 +446,7 @@ h1,h2,h3,p,b,i,em,dt,dd,span,small,strong,output,button,.chip,.tod b,.ride-day b
       <div class="hero-row">
         <div>
           <p class="sub" data-t="tagline">A 2-day blind date trip for TIET students. Friends from outside can join too.</p>
+          <p class="pick" data-t="pickLine">Pickup from Patiala &amp; Chandigarh</p>
           <div class="cta"><button class="btn" id="hero-cta" type="button" data-list data-magnet><span>DM "LIST" for Early List</span></button><a class="txt" href="#itinerary">See the 2-Day Arc</a></div>
           <p class="note" data-t="note">Joining the list is not a booking.</p>
         </div>
@@ -468,6 +474,7 @@ h1,h2,h3,p,b,i,em,dt,dd,span,small,strong,output,button,.chip,.tod b,.ride-day b
           <div><dt>MEALS</dt><dd data-t="meals">Breakfast, lunch and dinner</dd></div>
           <div><dt>OPEN TO</dt><dd data-t="openTo">TIET students + outside friends</dd></div>
           <div><dt>STATUS</dt><dd data-t="status">Place &amp; price: To be announced</dd></div>
+          <div class="wide"><dt>PICKUP</dt><dd data-t="pickup">Patiala &amp; Chandigarh</dd></div>
         </dl>
         <div class="toy" data-rise>
           <div class="sticker"><p>This weekend, call me</p><output id="code" aria-live="polite">VELVET-07</output></div>
@@ -519,6 +526,8 @@ h1,h2,h3,p,b,i,em,dt,dd,span,small,strong,output,button,.chip,.tod b,.ride-day b
             <div><dt>Meals</dt><dd data-t="meals">Breakfast, lunch and dinner</dd></div>
             <div><dt>Place</dt><dd data-t="place">To be announced</dd></div>
             <div><dt>Price</dt><dd data-t="price">To be announced</dd></div>
+            <div class="two-col"><dt>Pickup</dt><dd data-t="pickup">Patiala &amp; Chandigarh</dd></div>
+            <div><dt>Instagram</dt><dd><a data-ig href="https://www.instagram.com/tiet_tafri/" target="_blank" rel="noopener">@tiet_tafri</a></dd></div>
           </dl>
         </div>
         <div class="tk tk-b" id="stub">
@@ -537,9 +546,9 @@ h1,h2,h3,p,b,i,em,dt,dd,span,small,strong,output,button,.chip,.tod b,.ride-day b
     <div class="foot">
       <p class="foot-t" data-t="title">Code Name: Valentine</p>
       <div>
-        <ul><li><a href="#vibe">Vibe</a></li><li><a href="#itinerary">Itinerary</a></li><li><a href="#moments">Moments</a></li><li><a href="#early-list">Early List</a></li><li><a id="ig" href="#early-list" target="_blank" rel="noopener">Instagram</a></li></ul>
+        <ul><li><a href="#vibe">Vibe</a></li><li><a href="#itinerary">Itinerary</a></li><li><a href="#moments">Moments</a></li><li><a href="#early-list">Early List</a></li><li><a data-ig href="https://www.instagram.com/tiet_tafri/" target="_blank" rel="noopener">@tiet_tafri</a></li></ul>
         <p data-t="status">Place &amp; price: To be announced</p>
-        <p class="s"><span data-t="listLine">DM "LIST" to join the early list.</span> <span data-t="note">Joining the list is not a booking.</span></p>
+        <p class="s"><span data-t="listLine">DM "LIST" to @tiet_tafri to join the early list.</span> <span data-t="note">Joining the list is not a booking.</span></p>
       </div>
     </div>
     <p class="disc" data-t="disclaimer">Student-run. Not an official college event.</p>
@@ -579,9 +588,10 @@ const TRIP_CONFIG = {
   // ── 1. Announce these when they are final ──────────────────────────
   place: "To be announced",            // e.g. the villa or town name
   price: "To be announced",            // e.g. the amount per person
+  pickup: "Patiala & Chandigarh",      // the cities the trip leaves from
 
   // ── 2. Where the "LIST" messages go ────────────────────────────────
-  instagramHandle: "@codenamevalentine", // PLACEHOLDER: put your real page here before sharing the link
+  instagramHandle: "@tiet_tafri",      // every Instagram link and handle on the page comes from here
   get instagramUrl() { return "https://www.instagram.com/" + this.instagramHandle.replace("@", "").trim() + "/"; },
   whatsappNumber: "",                  // country code + number, digits only. Empty = Instagram is used
 
@@ -672,10 +682,11 @@ const TRIP_CONFIG = {
     S: ["Siblings", "Ouch. Try it with full names."]
   },
 
-  // ── 9. FAQ. {reveal} writes itself from place and price above ──────
+  // ── 9. FAQ. {reveal} and {pickup} write themselves from section 1 ──────
   faq: [
     { q: "Who can join?", a: "TIET students, and friends from outside. Bring your roommate or your school friend. 30 people in total: 15 boys and 15 girls." },
     { q: "Where does everyone sleep?", a: "One villa, separate beds. Everybody gets their own." },
+    { q: "Where is the pickup?", a: "{pickup}. The exact spots and times are to be announced." },
     { q: "Is food included?", a: "Yes. Breakfast, lunch and dinner." },
     { q: "When will the place and price be revealed?", a: "{reveal}" },
     { q: "What does joining the early list mean?", a: "Joining the list is not a booking. You send us a DM that says LIST, and we message you when the place and price are final. You pay nothing and promise nothing." },
@@ -703,19 +714,19 @@ const reveal = tba(T.place) && tba(T.price) ? "Both are to be announced. The mom
   : "Place: " + say(T.place) + ". Price: " + say(T.price) + "." + (tba(T.place) || tba(T.price) ? " The other one goes up here as soon as it's final." : "");
 const TEXT = {
   title: T.title, tagline: T.tagline, note: T.listNote, disclaimer: T.disclaimer, stay: T.stay, meals: T.meals, openTo: T.openTo, status,
+  pickup: say(T.pickup), pickLine: tba(T.pickup) ? "" : "Pickup from " + T.pickup,
   place: say(T.place), price: say(T.price), dateMain: T.dates, dateSub: T.weekdays + ", " + T.nights,
   badge: [T.weekdays, T.dates, T.nights].join(" • ").toUpperCase(),
   spots: T.totalSpots + " Spots • " + T.boysSpots + "B / " + T.girlsSpots + "G",
   people: T.totalSpots + " people", ratio: T.boysSpots + " boys + " + T.girlsSpots + " girls",
   sum: T.boysSpots + " Boys + " + T.girlsSpots + " Girls = " + T.totalSpots + " People",
   boysLeft: left(T.boysSpots, T.boysTaken), girlsLeft: left(T.girlsSpots, T.girlsTaken),
-  listLine: 'DM "LIST" to join the early list.', clipsNote: T.clipsNote || "", momentsNote: T.IMAGES.every(i => i.src) ? "" : T.imagesNote
+  listLine: T.whatsappNumber ? 'DM "LIST" to join the early list.' : 'DM "LIST" to ' + T.instagramHandle + ' to join the early list.', clipsNote: T.clipsNote || "", momentsNote: T.IMAGES.every(i => i.src) ? "" : T.imagesNote
 };
 $$("[data-t]").forEach(e => { const v = TEXT[e.dataset.t]; if (v !== undefined) e.textContent = String(v).replace("To be announced", "To\u00a0be\u00a0announced"); });
 $("[data-n=boys]").textContent = T.boysSpots; $("[data-n=girls]").textContent = T.girlsSpots;
 $(".pre-a").textContent = "DECRYPTING // " + T.dates.toUpperCase(); $(".pre-b").textContent = T.title.toUpperCase();
-$("#until").textContent = T.countdownLabel; $("#ig").href = T.instagramUrl;
-if (T.instagramHandle === "@codenamevalentine") console.warn("TRIP_CONFIG.instagramHandle is still the placeholder. Change it before you share this page.");
+$("#until").textContent = T.countdownLabel; $$("[data-ig]").forEach(e => { e.href = T.instagramUrl; e.textContent = T.instagramHandle; });
 
 /* ── headline ── */
 const cut = T.title.indexOf(":") + 1, lines = cut ? [T.title.slice(0, cut), T.title.slice(cut).trim()] : [T.title, ""];
@@ -870,7 +881,7 @@ if ($("#shake")) { const box = $(".c-polaroids .set"), b = $("#shake"), all = $$
 $("#wall").innerHTML = T.IMAGES.map((m, i) => '<figure class="fr ' + (m.frame === "dark" ? "drk" : "pol") + '" style="--a:' + [-2.5, 1.2, -1, 3][i % 4] + 'deg"><div>' + '<img class="st"' + (m.src ? ' alt="" aria-hidden="true"' : ' alt="' + esc(m.alt) + '"') + ' data-still="' + esc(m.still || "g_fire") + '">' + (m.src ? '<img src="' + esc(m.src) + '" alt="' + esc(m.alt) + '" loading="lazy" decoding="async">' : "") + "</div><figcaption><b>" + esc(m.title) + "</b><span>" + esc(m.caption) + "</span></figcaption></figure>").join("");
 $$("[data-still]").forEach(n => media(n.dataset.still).then(u => { if (u) n.src = u; }));
 $$("#wall img:not(.st)").forEach(im => im.addEventListener("error", () => im.remove()));   // a missing photo falls back to the still under it
-$("#qa").innerHTML = T.faq.map((f, i) => '<div><h3><button type="button" id="q' + i + '" aria-expanded="' + !i + '" aria-controls="a' + i + '"><span>' + esc(f.q) + '</span><i aria-hidden="true"></i></button></h3><div class="ans' + (i ? "" : " on") + '" id="a' + i + '" role="region" aria-labelledby="q' + i + '"><p>' + esc(f.a.replace("{reveal}", reveal)) + "</p></div></div>").join("");
+$("#qa").innerHTML = T.faq.map((f, i) => '<div><h3><button type="button" id="q' + i + '" aria-expanded="' + !i + '" aria-controls="a' + i + '"><span>' + esc(f.q) + '</span><i aria-hidden="true"></i></button></h3><div class="ans' + (i ? "" : " on") + '" id="a' + i + '" role="region" aria-labelledby="q' + i + '"><p>' + esc(f.a.replace("{reveal}", reveal).replace("{pickup}", say(T.pickup))) + "</p></div></div>").join("");
 $("#qa").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const on = b.getAttribute("aria-expanded") !== "true"; b.setAttribute("aria-expanded", on); $("#" + b.getAttribute("aria-controls")).classList.toggle("on", on); setTimeout(() => window.ScrollTrigger && ScrollTrigger.refresh(), 500); });
 { const R = rng(8), one = (n, gone, g) => Array.from({ length: n }, (_, i) => '<span class="match' + (g ? " g" : "") + ((g ? i >= n - gone : i < gone) ? " out" : "") + '" style="--h:' + (R() * 12).toFixed(1) + ";--r:" + ((R() - .5) * 7).toFixed(1) + "deg;--d:" + R().toFixed(2) + '"><u></u></span>').join("");
   const m = $("#matches"); m.innerHTML = one(T.boysSpots, T.boysTaken, 0) + "<span></span>" + one(T.girlsSpots, T.girlsTaken, 1);
